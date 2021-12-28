@@ -1,5 +1,5 @@
 # Welcome to our Wiki!
-In this Wiki doc we'll introduce our algorithm performances in Python and Java.
+In this Wiki doc we'll introduce our algorithm performances in Python and Java. Times are measured by milliseconds.
 ## Computer info:
 
 -System type 64-bit operating system, x64-based processor
